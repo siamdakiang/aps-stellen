@@ -2107,5 +2107,77 @@
       "address": "Irresbergstraße 2, 4694 Ohlsdorf",
       "fetched_at": "2026-11-23"
     }
+  },
+  "401102": {
+    "stats": {
+      "students": 320,
+      "classes": 14,
+      "address": "Flötzerweg 88, 4030 Linz",
+      "fetched_at": "2026-12-16"
+    }
+  },
+  "403022": {
+    "stats": {
+      "students": 198,
+      "classes": 10,
+      "address": "Pernau, Handel-Mazetti-Straße 5, 4600 Wels",
+      "fetched_at": "2026-12-16"
+    }
+  },
+  "403031": {
+    "stats": {
+      "students": 299,
+      "classes": 15,
+      "address": "Kopernikusstraße 1b, 4600 Wels",
+      "fetched_at": "2026-12-16"
+    }
+  },
+  "408102": {
+    "stats": {
+      "students": 166,
+      "classes": 9,
+      "address": "Steegenstraße 15, 4722 Peuerbach",
+      "fetched_at": "2026-12-16"
+    }
+  },
+  "408321": {
+    "stats": {
+      "students": 84,
+      "classes": 5,
+      "address": "Taufkirchen an der Trattnach 44, 4715 Taufkirchen an der Trattnach",
+      "fetched_at": "2026-12-16"
+    }
+  },
+  "409291": {
+    "stats": {
+      "students": 53,
+      "classes": 3,
+      "address": "Spießengraben 2, 4562 Steinbach am Ziehberg",
+      "fetched_at": "2026-12-16"
+    }
+  },
+  "410031": {
+    "stats": {
+      "students": 304,
+      "classes": 15,
+      "address": "Anton Bruckner Straße 10, 4052 Ansfelden",
+      "fetched_at": "2026-12-16"
+    }
+  },
+  "415021": {
+    "stats": {
+      "students": 113,
+      "classes": 8,
+      "address": "Schulstraße 5, 4421 Aschach an der Steyr",
+      "fetched_at": "2026-12-16"
+    }
+  },
+  "416112": {
+    "stats": {
+      "students": 219,
+      "classes": 10,
+      "address": "Schulstraße 12, 4101 Feldkirchen an der Donau",
+      "fetched_at": "2026-12-16"
+    }
   }
 }
