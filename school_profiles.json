@@ -2179,5 +2179,13 @@
       "address": "Schulstraße 12, 4101 Feldkirchen an der Donau",
       "fetched_at": "2026-12-16"
     }
+  },
+  "404172": {
+    "stats": {
+      "students": 133,
+      "classes": 8,
+      "address": "Schulstraße 17, 5221 Lochen am See",
+      "fetched_at": "2026-12-17"
+    }
   }
 }
