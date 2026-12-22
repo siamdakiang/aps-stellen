@@ -2187,5 +2187,13 @@
       "address": "Schulstraße 17, 5221 Lochen am See",
       "fetched_at": "2026-12-17"
     }
+  },
+  "412012": {
+    "stats": {
+      "students": 165,
+      "classes": 8,
+      "address": "Eberschwang 124, 4906 Eberschwang",
+      "fetched_at": "2026-12-22"
+    }
   }
 }
